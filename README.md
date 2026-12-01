@@ -70,20 +70,12 @@ JogoPong/
 ## Como Executar
 
 1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
+   ```bash 
+   git clone [https://github.com/davidgeraldi](https://github.com/davidgeraldi)
    ```
 2. Abra o arquivo de solução (`.sln`) no **Visual Studio**.
 3. Aguarde a restauração das dependências, se houver.
 4. Pressione **F5** (ou clique no botão **Iniciar**) para compilar e executar a aplicação.
-
----
-
-## Demonstração
-
-- **Vídeo demonstrativo:** [Inserir link do vídeo]
-
-*(Opcional: adicione capturas de tela na pasta `docs/` do repositório e exiba aqui usando `![Tela do Jogo](docs/print.png)`)*
 
 ---
 
