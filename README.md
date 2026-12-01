@@ -71,7 +71,7 @@ JogoPong/
 
 1. Clone este repositório:
    ```bash 
-   git clone [https://github.com/davidgeraldi](https://github.com/davidgeraldi)
+   git clone https://github.com/davidgeraldi/Jogo-Pong.git
    ```
 2. Abra o arquivo de solução (`.sln`) no **Visual Studio**.
 3. Aguarde a restauração das dependências, se houver.
