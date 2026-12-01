@@ -76,10 +76,3 @@ JogoPong/
 2. Abra o arquivo de solução (`.sln`) no **Visual Studio**.
 3. Aguarde a restauração das dependências, se houver.
 4. Pressione **F5** (ou clique no botão **Iniciar**) para compilar e executar a aplicação.
-
----
-
-## Autores
-
-- **[Seu Nome Completo]** — [Link do GitHub](https://github.com/SEU_USUARIO)
-- **[Nome do Integrante 2]** *(remova se for trabalho individual)*
