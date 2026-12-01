@@ -1,0 +1,9 @@
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.csproj.AssemblyReference.cache
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.Properties.Resources.resources
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.csproj.GenerateResource.cache
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.csproj.CoreCompileInputs.cache
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\bin\Debug\JogoPong.exe.config
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\bin\Debug\JogoPong.exe
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\bin\Debug\JogoPong.pdb
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.exe
+C:\Users\david\OneDrive\Desktop\POO\JogoPong\JogoPong\obj\Debug\JogoPong.pdb
